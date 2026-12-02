@@ -1,0 +1,30 @@
+.jwa-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.jwa-hint{color:#646970;font-size:12.5px}
+.jwa-scroll{overflow-x:auto;padding-bottom:6px}
+.jwa-grid{display:grid;gap:4px;min-width:760px}
+.jwa-th{background:#f0f4fb;border:1px solid #c3cde1;border-radius:6px;padding:6px;display:flex;flex-direction:column;gap:4px}
+.jwa-th input{width:100%;text-align:center;padding:2px 4px;font-size:12px;min-height:28px}
+.jwa-th input:first-child{font-weight:700;font-size:14px}
+.jwa-th.is-break{background:#fff4d6;border-color:#e6c55c}
+.jwa-ctl{display:flex;justify-content:center;gap:3px}
+.jwa-ctl .button{min-height:24px;line-height:22px;padding:0 8px}
+.jwa-day{display:grid;place-items:center;font-weight:800;font-size:15px;background:#0b3a8c;color:#fff;border-radius:6px}
+.jwa-slot{display:grid;place-items:center;min-height:64px;border:2px dashed #cdd6e8;border-radius:6px;color:#9aa8c4;font-size:22px;cursor:pointer;background:#fafbfe}
+.jwa-slot:hover,.jwa-slot:focus{border-color:#0b3a8c;color:#0b3a8c;background:#eef3fc;outline:0}
+.jwa-cell{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:64px;padding:6px 8px;background:#fff;border:1px solid #9fb0d3;border-radius:6px;cursor:grab;box-shadow:0 1px 2px rgba(0,0,0,.06);overflow:hidden}
+.jwa-cell:hover,.jwa-cell:focus{border-color:#0b3a8c;box-shadow:0 0 0 2px rgba(11,58,140,.25);outline:0}
+.jwa-cell strong{font-size:15px}.jwa-cell em{font-size:11px;margin-left:6px;font-style:normal;opacity:.75}
+.jwa-cell small{font-size:11px;opacity:.8;text-transform:uppercase}
+.jwa-cell.is-drag{opacity:.4}
+.is-over{outline:3px solid #f5b50a!important;outline-offset:-2px}
+.jwa-break{display:grid;place-items:center;writing-mode:vertical-rl;font-weight:800;letter-spacing:.15em;background:#fff4d6;border:1px solid #e6c55c;border-radius:6px;color:#7a5b00}
+.jwa-ov{position:fixed;inset:0;background:rgba(10,20,45,.5);z-index:100100;display:grid;place-items:center;padding:16px}
+.jwa-box{background:#fff;border-radius:10px;padding:20px 22px;width:100%;max-width:420px;max-height:90vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.jwa-box h3{margin:0 0 12px}
+.jwa-box label{display:block;margin-bottom:10px;font-weight:600}
+.jwa-box label span{display:block;margin-bottom:3px;font-size:13px}
+.jwa-box input[type=text],.jwa-box input[type=number]{width:100%}
+.jwa-box .jwa-color{display:flex;align-items:center;gap:8px}
+.jwa-box .jwa-color span{margin:0}
+.jwa-actions{display:flex;gap:8px;margin-top:14px}
+.jwa-del{color:#b32d2e!important;border-color:#b32d2e!important}
