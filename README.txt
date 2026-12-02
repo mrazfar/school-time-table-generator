@@ -1,4 +1,4 @@
-JADUAL WAKTU SEKOLAH (plugin)
+JADUAL WAKTU SEKOLAH (wordpress plugin)
 1. Plugins > Add New > Upload > aktifkan. Halaman "Jadual Waktu" dicipta automatik dengan [senarai_jadual_waktu].
 2. Menu Jadual Waktu > Tambah Jadual: tajuk (di atas), sub-tajuk, teks bawah, kemudian bina jadual di "Editor Jadual".
    - Klik "+" untuk tambah sel, klik sel untuk sunting (subjek, nota, guru, masa khas, gabung lajur, warna).
